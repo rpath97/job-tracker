@@ -1,6 +1,10 @@
 # Job Tracker
 
+[![Project checks](https://github.com/rpath97/job-tracker/actions/workflows/checks.yml/badge.svg)](https://github.com/rpath97/job-tracker/actions/workflows/checks.yml)
+
 A responsive Kanban workspace for managing a software engineering job search.
+
+**[Open the live demo](https://job-tracker-chi-six.vercel.app)**
 
 ## Features
 
@@ -42,6 +46,6 @@ Sign-out and account changes clear the displayed records immediately. Late respo
 
 ## Checks
 
-The GitHub workflow runs tests, lint, a production build, and redacted Gitleaks scans of current files and all reachable fetched branch/tag history. Automated secret detection is not a guarantee that all sensitive information is absent.
+The GitHub workflow runs a production-dependency audit, tests, lint, a production build, and redacted Gitleaks scans of current files and all reachable fetched branch/tag history. A full dependency audit is also reported separately. Automated secret detection is not a guarantee that all sensitive information is absent.
 
 The regression suite uses simulated accounts and database responses. It does not access production credentials, create real users, modify existing cloud data, or certify live Row Level Security configuration.
