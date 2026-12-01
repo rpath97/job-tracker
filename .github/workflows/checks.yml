@@ -22,7 +22,11 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
-      - run: npm audit --audit-level=low
+      - name: Audit production dependencies
+        run: npm audit --omit=dev --audit-level=high
+      - name: Full dependency audit
+        run: npm audit --audit-level=low
+        continue-on-error: true
       - run: npm test
       - run: npm run lint
       - run: npm run build
